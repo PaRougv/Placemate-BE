@@ -1,7 +1,9 @@
 import app from "./src/app.js";
 import { connectDB } from "./src/db/connectDb.db.js";
 
-app.listen(process.env.PORT , () => {
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT , () => {
     connectDB()
-    console.log(`Server running on Port ${process.env.PORT}`)
+    console.log(`Server running on Port ${PORT}`)
 })

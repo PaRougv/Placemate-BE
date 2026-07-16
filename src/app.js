@@ -6,10 +6,11 @@ import questionRoutes from './routes/problems.routes.js'
 import cors from 'cors'
 
 const app = express();
+const frontendOrigin = process.env.FRONTEND_URL || "http://localhost:5173";
 
 app.use(cors({
-  origin: process.env.FRONTEND_URL,   
-  credentials: true                   
+  origin: frontendOrigin,
+  credentials: true
 }));
 
 app.use(express.json());
